@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "E-commerce",
-  description: "Next.js + Tailwind + daisyUI App",
+  description: "E-commerce demo with Next.js 15, Tailwind, DaisyUI",
 };
 
 export default function RootLayout({ children }) {
