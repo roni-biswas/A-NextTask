@@ -1,6 +1,6 @@
 import Container from "./Container";
 import Image from "next/image";
-import heroImg from "@/assets/hero-img.jpg"; // ✅ import image
+import heroImg from "@/assets/hero-img.jpg";
 
 export default function Hero() {
   return (
