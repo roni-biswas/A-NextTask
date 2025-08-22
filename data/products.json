@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone X1",
+    "description": "A powerful smartphone with sleek design and high performance.",
+    "price": 799,
+    "image": "/assets/products/phone.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Laptop Pro",
+    "description": "A lightweight laptop with all-day battery life.",
+    "price": 1299,
+    "image": "/assets/products/laptop.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling headphones with crystal clear sound.",
+    "price": 199,
+    "image": "/assets/products/headphones.jpg"
+  }
+]
