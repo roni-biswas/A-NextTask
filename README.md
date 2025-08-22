@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Ecom - Next.js E-commerce Platform
 
-## Getting Started
+## Project Description
+**Ecom** is a modern e-commerce platform built with **Next.js 15 (App Router)**, **Tailwind CSS**, and **DaisyUI**.  
+It features a landing page, product listing, product details, authentication via **NextAuth.js** (Google and credentials login), and a protected dashboard to add new products.  
 
-First, run the development server:
+This project demonstrates modern frontend development with **React 18**, responsive design, and secure user authentication.
 
+**Live Demo:** [https://ecom-gray-delta.vercel.app/](https://ecom-gray-delta.vercel.app/)
+
+---
+
+## Table of Contents
+- [Project Description](#project-description)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Setup & Installation](#setup--installation)
+- [Folder Structure](#folder-structure)
+- [Route Summary](#route-summary)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
+
+## Features
+- Responsive design using **Tailwind CSS** + **DaisyUI**
+- Dark/Light theme toggle
+- Client-side authentication with **NextAuth.js**
+- Public and protected pages
+- Product management (add products)
+- Hero, Navbar, and Footer components
+- Fully SSR-safe and deployable to Vercel
+
+---
+
+## Tech Stack
+- **Next.js 15 (App Router)**
+- **React 18**
+- **Tailwind CSS**
+- **DaisyUI**
+- **NextAuth.js**
+- **Vercel Deployment**
+
+---
+
+## Setup & Installation
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+git clone https://github.com/roni-biswas/A-NextTask
+cd ecom
