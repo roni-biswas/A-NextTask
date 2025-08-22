@@ -1,23 +1,58 @@
 [
   {
     "id": 1,
-    "name": "Smartphone X1",
-    "description": "A powerful smartphone with sleek design and high performance.",
-    "price": 799,
-    "image": "/assets/products/phone.jpg"
+    "name": "Smartphone X",
+    "description": "High-performance smartphone with modern design.",
+    "price": "$799",
+    "image": "/assets/products/laptop.jpg"
   },
   {
     "id": 2,
-    "name": "Laptop Pro",
-    "description": "A lightweight laptop with all-day battery life.",
-    "price": 1299,
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling headphones with deep bass.",
+    "price": "$199",
     "image": "/assets/products/laptop.jpg"
   },
   {
     "id": 3,
-    "name": "Wireless Headphones",
-    "description": "Noise-cancelling headphones with crystal clear sound.",
-    "price": 199,
-    "image": "/assets/products/headphones.jpg"
+    "name": "Gaming Laptop",
+    "description": "Powerful laptop for gaming and productivity.",
+    "price": "$1499",
+    "image": "/assets/products/laptop.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Smartwatch Pro",
+    "description": "Track your health and stay connected on the go.",
+    "price": "$299",
+    "image": "/assets/products/laptop.jpg"
+  },
+  {
+    "id": 5,
+    "name": "4K Monitor",
+    "description": "Ultra HD display with vibrant colors.",
+    "price": "$499",
+    "image": "/assets/products/laptop.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Bluetooth Speaker",
+    "description": "Portable speaker with crystal-clear sound.",
+    "price": "$149",
+    "image": "/assets/products/laptop.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Tablet Air",
+    "description": "Lightweight tablet with powerful performance.",
+    "price": "$599",
+    "image": "/assets/products/laptop.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Wireless Mouse",
+    "description": "Ergonomic design with smooth precision.",
+    "price": "$49",
+    "image": "/assets/products/laptop.jpg"
   }
 ]

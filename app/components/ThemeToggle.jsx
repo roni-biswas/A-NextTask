@@ -2,42 +2,50 @@
 import { useEffect, useState } from "react";
 
 const ThemeToggle = () => {
-  const getInitialTheme = () => {
-    // Check localStorage first
-    const storedTheme = localStorage.getItem("theme");
-    if (storedTheme) return storedTheme;
-
-    // Otherwise, use OS preference
-    return window.matchMedia("(prefers-color-scheme: dark)").matches
-      ? "dark"
-      : "light";
-  };
-
-  const [theme, setTheme] = useState(getInitialTheme);
+  const [theme, setTheme] = useState("light"); // default to light
+  const [mounted, setMounted] = useState(false); // track if component mounted
 
   useEffect(() => {
-    // Set DaisyUI theme
-    document.documentElement.setAttribute("data-theme", theme);
+    // now it's safe to access localStorage and window
+    const storedTheme = localStorage.getItem("theme");
+    const initialTheme =
+      storedTheme ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches
+        ? "dark"
+        : "light");
 
-    // Also set Tailwind's dark mode class
-    document.documentElement.classList.toggle("dark", theme === "dark");
+    setTheme(initialTheme);
 
-    // Save theme preference
-    localStorage.setItem("theme", theme);
-  }, [theme]);
+    // set DaisyUI theme
+    document.documentElement.setAttribute("data-theme", initialTheme);
+    document.documentElement.classList.toggle("dark", initialTheme === "dark");
+
+    setMounted(true);
+  }, []);
+
+  const toggleTheme = () => {
+    const newTheme = theme === "light" ? "dark" : "light";
+    setTheme(newTheme);
+    document.documentElement.setAttribute("data-theme", newTheme);
+    document.documentElement.classList.toggle("dark", newTheme === "dark");
+    localStorage.setItem("theme", newTheme);
+  };
+
+  // render nothing on server to prevent mismatch
+  if (!mounted) return null;
 
   return (
     <label className="swap swap-rotate mx-4">
-      {/* this hidden checkbox controls the state */}
       <input
-        onChange={() => setTheme(theme === "light" ? "dark" : "light")}
         type="checkbox"
+        checked={theme === "dark"}
+        onChange={toggleTheme}
         className="theme-controller"
       />
 
       {/* sun icon */}
       <svg
-        className="swap-off h-8 w-8  md:h-9 md:w-9 fill-current"
+        className="swap-off h-8 w-8 md:h-9 md:w-9 fill-current"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 24 24"
       >
